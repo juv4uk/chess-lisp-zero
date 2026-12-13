@@ -44,3 +44,9 @@ provenance record.
 
 The icon files in `src-tauri/icons/` were generated programmatically for this
 project and are not derived from any third-party icon set.
+
+## Ліцензія та походження
+
+Кореневий [LICENSE](LICENSE) застосовується до оригінальних авторських матеріалів проєкту. Майбутні runtime-залежності, ваги, датасети й ігрові корпуси мають зберігати власні upstream-умови та notices; їхня наявність тут не робить їх ВОЛЬНІСТЮ.
+
+Повні правила: [VOLNOST-AND-AUTHORSHIP.md](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/VOLNOST-AND-AUTHORSHIP.md).
