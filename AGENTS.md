@@ -2,9 +2,9 @@
 
 Наш підтверджений оригінальний авторський внесок — під ВОЛЬНІСТЮ; чужий код, upstream, форки, vendor, submodule, бібліотеки, дані, моделі, книги та медіа залишаються під їхніми власними ліцензіями і notices. Наявність компонента в репозиторії не переліцензовує його.
 
-**Єдина міжрепозиторна політика та повні правила застосування:** [VOLNOST-AND-AUTHORSHIP.md](https://github.com/juv4uk/pravda/blob/master/docs/LICENSING-POLICY.md).
+**Єдина міжрепозиторна політика та повні правила застосування:** [VOLNOST-AND-AUTHORSHIP.md](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/VOLNOST-AND-AUTHORSHIP.md).
 
-Прочитай [єдину політику ВОЛЬНОСТІ](https://github.com/juv4uk/pravda/blob/master/docs/LICENSING-POLICY.md) та [реєстр походження](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/REPOSITORIES-LICENSE-AUDIT.md).
+Прочитай [єдину політику ВОЛЬНОСТІ](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/VOLNOST-AND-AUTHORSHIP.md) та [реєстр походження](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/REPOSITORIES-LICENSE-AUDIT.md).
 
 **Переваги за задумом:** вільне користування, вивчення, зміна й творення нового; взаємність волі; симетрія автора й користувача; відмова від влади над наступником; прагнення залишати більше можливостей і менше залежності; простота людського прочитання. Не видавай цінності за юридичні гарантії.
 
