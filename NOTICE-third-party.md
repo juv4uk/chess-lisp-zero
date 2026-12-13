@@ -30,6 +30,10 @@ uses published perft reference data for standard chess-programming-wiki
 test positions instead — public facts/numbers, not third-party code, so
 no license/NOTICE entry is needed for it at all.
 
+
+
+Повна політика авторства, переваг «ВОЛЬНОСТІ» та меж стороннього походження: [Політика ліцензування «ВОЛЬНІСТЬ»](https://github.com/juv4uk/pravda/blob/master/docs/LICENSING-POLICY.md). Сторонні компоненти, якщо вони додаються, зберігають власні ліцензії та NOTICE; ВОЛЬНІСТЬ не поширюється на upstream-код.
+
 ## License of this repository
 
 Author-owned work in this repository is released under [ВОЛЬНІСТЬ](LICENSE).
