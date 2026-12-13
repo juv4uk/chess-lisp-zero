@@ -4,7 +4,7 @@
 
 **Єдина міжрепозиторна політика та повні правила застосування:** [VOLNOST-AND-AUTHORSHIP.md](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/VOLNOST-AND-AUTHORSHIP.md).
 
-Прочитай [єдину політику ВОЛЬНОСТІ](https://github.com/juv4uk/pravda/blob/master/VOLNOST-POLICY.md) та [реєстр походження](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/REPOSITORIES-LICENSE-AUDIT.md).
+Прочитай [єдину політику ВОЛЬНОСТІ](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/VOLNOST-AND-AUTHORSHIP.md) та [реєстр походження](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/REPOSITORIES-LICENSE-AUDIT.md).
 
 **Переваги за задумом:** вільне користування, вивчення, зміна й творення нового; взаємність волі; симетрія автора й користувача; відмова від влади над наступником; прагнення залишати більше можливостей і менше залежності; простота людського прочитання. Не видавай цінності за юридичні гарантії.
 
@@ -26,7 +26,7 @@
 - Не домислюй окремі дозволи чи умови щодо комерційного використання, субліцензування, патентів, торговельних марок, атрибуції, copyleft/share-alike, гарантій, відповідальності, termination або сумісності. Не називай ВОЛЬНІСТЬ MIT/GPL/Apache, public domain, OSI-approved чи стандартним SPDX ID. `LicenseRef-Volnist` — лише custom SPDX LicenseRef, якщо він визначений у проєкті.
 - Перед перенесенням перевір автора, origin, точний upstream commit/версію, LICENSE/NOTICE і scope. Git history та чужі notices не переписувати.
 
-Повне пояснення чинного тексту, переваг, меж і процедури: [VOLNOST-POLICY.md](https://github.com/juv4uk/pravda/blob/master/VOLNOST-POLICY.md).
+Повне пояснення чинного тексту, переваг, меж і процедури: [VOLNOST-AND-AUTHORSHIP.md](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/VOLNOST-AND-AUTHORSHIP.md).
 
 **Коротке правило:** НАШЕ ПІДТВЕРДЖЕНЕ АВТОРСЬКЕ — ВОЛЬНІСТЬ. ЧУЖЕ — ЙОГО ЛІЦЕНЗІЯ. ЗМІШАНЕ — РОЗДІЛИТИ. НЕВІДОМЕ — BLOCK / ASK-OWNER.
 
