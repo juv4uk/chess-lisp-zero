@@ -32,11 +32,11 @@ no license/NOTICE entry is needed for it at all.
 
 
 
-Повна політика авторства, переваг «ВОЛЬНОСТІ» та меж стороннього походження: [Політика ліцензування «ВОЛЬНІСТЬ»](https://github.com/juv4uk/pravda/blob/master/docs/LICENSING-POLICY.md). Сторонні компоненти, якщо вони додаються, зберігають власні ліцензії та NOTICE; ВОЛЬНІСТЬ не поширюється на upstream-код.
+Повна політика авторства, переваг «ВОЛЬНОСТІ» та меж стороннього походження: [Політика ліцензування «ВОЛЬНОСТІ»](https://github.com/juv4uk/pravda/blob/master/docs/LICENSING-POLICY.md). Сторонні компоненти, якщо вони додаються, зберігають власні ліцензії та NOTICE; ВОЛЬНОСТІ не поширюються на upstream-код.
 
 ## License of this repository
 
-Author-owned work in this repository is released under [ВОЛЬНІСТЬ](LICENSE).
+Author-owned work in this repository is released under [ВОЛЬНОСТІ](LICENSE).
 Third-party material, if admitted later, keeps its own applicable license and
 provenance record.
 
@@ -47,6 +47,6 @@ project and are not derived from any third-party icon set.
 
 ## Ліцензія та походження
 
-Кореневий [LICENSE](LICENSE) застосовується до оригінальних авторських матеріалів проєкту. Майбутні runtime-залежності, ваги, датасети й ігрові корпуси мають зберігати власні upstream-умови та notices; їхня наявність тут не робить їх ВОЛЬНІСТЮ.
+Кореневий [LICENSE](LICENSE) застосовується до оригінальних авторських матеріалів проєкту. Майбутні runtime-залежності, ваги, датасети й ігрові корпуси мають зберігати власні upstream-умови та notices; їхня наявність тут не робить їх ВОЛЬНОСТЯМИ.
 
-Повні правила: [VOLNOST-AND-AUTHORSHIP.md](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/VOLNOST-AND-AUTHORSHIP.md).
+Повні правила: [VOLNOSTI-AND-AUTHORSHIP.md](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/VOLNOSTI-AND-AUTHORSHIP.md).
