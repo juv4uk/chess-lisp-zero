@@ -10,9 +10,9 @@
 
 **Переваги за задумом:** вільне користування, вивчення, зміна й творення нового; взаємність волі; симетрія автора й користувача; відмова від влади над наступником; прагнення залишати більше можливостей і менше залежності; простота людського прочитання. Не видавай цінності за юридичні гарантії.
 
-**Межі:** не називай ВОЛЬНІСТЬ MIT/GPL/Apache, copyleft, public domain, OSI-approved або стандартним SPDX ID (`LicenseRef-Volnist` — лише власний LicenseRef). Не домислюй патентний grant, гарантії, відповідальність, termination, sublicensing, source publication, share-alike чи галузеві обмеження. Архівні VEPL/HFL-умови не є чинними.
+**Межі:** не називай ВОЛЬНІСТЬ MIT/GPL/Apache, copyleft, public domain, OSI-approved або стандартним SPDX ID (`LicenseRef-VOLNOSTI` — лише власний LicenseRef). Не домислюй патентний grant, гарантії, відповідальність, termination, sublicensing, source publication, share-alike чи галузеві обмеження. Архівні VEPL/HFL-умови не є чинними.
 
-Не змінюй кореневий LICENSE/VOLNOST.md без прямого рішення власника. Перед копіюванням перевір author, origin, точний upstream commit, LICENSE/NOTICE і scope; збережи чужі notices та історію. Невідоме = `NOT_VERIFIED / BLOCKED / ASK-OWNER`. Зовнішні контриб'ютори й AI/service-generated матеріали не стають нашими автоматично: перевір умови внеску/сервісу та право на ліцензування.
+Не змінюй кореневий LICENSE/VOLNOSTI.md без прямого рішення власника. Перед копіюванням перевір author, origin, точний upstream commit, LICENSE/NOTICE і scope; збережи чужі notices та історію. Невідоме = `NOT_VERIFIED / BLOCKED / ASK-OWNER`. Зовнішні контриб'ютори й AI/service-generated матеріали не стають нашими автоматично: перевір умови внеску/сервісу та право на ліцензування.
 
 Зовнішні внески й AI/service-generated матеріали не вважай автоматично авторськими; перевір права та умови джерела. Локальний NOTICE-third-party.md є обов'язковим: він визначає відсутність vendored third-party коду на цей момент і умови майбутнього приймання стороннього матеріалу. Перевіряй його перед кожним імпортом.
 
