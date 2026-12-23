@@ -155,4 +155,4 @@ authoritative state transition, chronological records і explicit max-ply draw.
 
 See [NOTICE-third-party.md](NOTICE-third-party.md) before importing any code, weights, dataset or game corpus. Future third-party material must keep its own terms.
 
-Повні правила для агентів і provenance: [політика ВОЛЬНОСТЕЙ](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/VOLNOSTI-AND-AUTHORSHIP.md).
+Повні правила для агентів і provenance: [політика ВОЛЬНОСТЕЙ](https://github.com/juv4uk/pravda/blob/master/docs/LICENSING-POLICY.md).

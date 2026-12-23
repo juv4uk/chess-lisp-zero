@@ -1,12 +1,12 @@
 # ЛІЦЕНЗІЯ ТА ПОХОДЖЕННЯ — ОБОВ'ЯЗКОВО ДЛЯ АГЕНТІВ
 
-Класифікуй кожен матеріал як OWNER_ORIGINAL / THIRD_PARTY / MIXED / NOT_VERIFIED. Назва репозиторію, власник акаунта, fork/import або наявність файла не доводять авторства чи права на перелiцензування. Зовнішній контриб'ютор має явно надати ліцензійні умови й підтвердити право їх надати; AI/service-generated результат перевіряй за умовами сервісу та provenance вхідних матеріалів.
+Встановлюй конкретні факти про автора, джерело, точний scope і чинні умови матеріалу. Категорій авторства чи походження не запроваджуй: власник їх не дозволяв. Назва репозиторію, власник акаунта, fork/import або наявність файла не доводять авторства чи права на перелiцензування. Зовнішній контриб'ютор має явно надати ліцензійні умови й підтвердити право їх надати; AI/service-generated результат перевіряй за умовами сервісу та provenance вхідних матеріалів.
 
 Наш підтверджений оригінальний авторський внесок — під ВОЛЬНОСТЯМИ; чужий код, upstream, форки, vendor, submodule, бібліотеки, дані, моделі, книги та медіа залишаються під їхніми власними ліцензіями і notices. Наявність компонента в репозиторії не переліцензовує його.
 
-**Єдина міжрепозиторна політика та повні правила застосування:** [VOLNOSTI-AND-AUTHORSHIP.md](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/VOLNOSTI-AND-AUTHORSHIP.md).
+**Єдина міжрепозиторна політика та повні правила застосування:** [LICENSING-POLICY.md](https://github.com/juv4uk/pravda/blob/master/docs/LICENSING-POLICY.md).
 
-Прочитай [єдину політику ВОЛЬНОСТЕЙ](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/VOLNOSTI-AND-AUTHORSHIP.md) та [реєстр походження](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/REPOSITORIES-LICENSE-AUDIT.md).
+Прочитай [єдину політику ВОЛЬНОСТЕЙ](https://github.com/juv4uk/pravda/blob/master/docs/LICENSING-POLICY.md) та [реєстр походження](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/REPOSITORIES-LICENSE-AUDIT.md).
 
 **Переваги за задумом:** вільне користування, вивчення, зміна й творення нового; взаємність волі; симетрія автора й користувача; відмова від влади над наступником; прагнення залишати більше можливостей і менше залежності; простота людського прочитання.
 
@@ -14,7 +14,7 @@
 
 **Межі:** не називай ВОЛЬНОСТІ MIT/GPL/Apache, copyleft, public domain, OSI-approved або стандартним SPDX ID (`LicenseRef-VOLNOSTI` — лише власний LicenseRef). Не домислюй патентний grant, гарантії, відповідальність, termination, sublicensing, source publication, share-alike чи галузеві обмеження. Архівні VEPL/HFL-умови не є чинними.
 
-Не змінюй кореневий LICENSE без прямого рішення власника. Перед копіюванням перевір author, origin, точний upstream commit, LICENSE/NOTICE і scope; збережи чужі notices та історію. Невідоме = `NOT_VERIFIED / BLOCKED / ASK-OWNER`. Зовнішні контриб'ютори й AI/service-generated матеріали не стають нашими автоматично: перевір умови внеску/сервісу та право на ліцензування.
+Не змінюй кореневий LICENSE без прямого рішення власника. Перед копіюванням перевір author, origin, точний upstream commit, LICENSE/NOTICE і scope; збережи чужі notices та історію. Невідоме = `BLOCKED / ASK-OWNER`. Зовнішні контриб'ютори й AI/service-generated матеріали не стають нашими автоматично: перевір умови внеску/сервісу та право на ліцензування.
 
 Зовнішні внески й AI/service-generated матеріали не вважай автоматично авторськими; перевір права та умови джерела. Локальний NOTICE-third-party.md є обов'язковим: він визначає відсутність vendored third-party коду на цей момент і умови майбутнього приймання стороннього матеріалу. Перевіряй його перед кожним імпортом.
 
