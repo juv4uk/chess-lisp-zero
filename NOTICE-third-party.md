@@ -47,6 +47,6 @@ project and are not derived from any third-party icon set.
 
 ## Ліцензія та походження
 
-Кореневий [LICENSE](LICENSE) застосовується до оригінальних авторських матеріалів проєкту. Майбутні runtime-залежності, ваги, датасети й ігрові корпуси мають зберігати власні upstream-умови та notices; їхня наявність тут не робить їх ВОЛЬНІСТЮ.
+Кореневий [LICENSE](LICENSE) застосовується до оригінальних авторських матеріалів проєкту. Майбутні runtime-залежності, ваги, датасети й ігрові корпуси мають зберігати власні upstream-умови та notices; їхня наявність тут не робить їх ВОЛЬНОСТЯМИ.
 
 Повні правила: [VOLNOSTI-AND-AUTHORSHIP.md](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/VOLNOSTI-AND-AUTHORSHIP.md).
