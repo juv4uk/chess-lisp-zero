@@ -2,7 +2,7 @@
 name = "chess-lisp-zero"
 version = "0.1.0"
 description = "Chess engine on SENS with Tauri shell"
-authors = ["chess-lisp-zero contributors"]
+authors = ["AHAPXICT"]
 edition = "2021"
 license-file = "../LICENSE"
 

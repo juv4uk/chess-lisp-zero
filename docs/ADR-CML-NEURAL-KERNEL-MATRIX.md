@@ -3,7 +3,7 @@
 **Status:** PROPOSED
 **Date:** 2026-08-27
 **Task:** CHESS-LISP-ZERO-CML-NEURAL-KERNEL-MATRIX
-**Author:** Vyasa (compiler steward)
+**Project author:** AHAPXICT · **Agent:** Vyasa (compiler steward)
 **Depends on:** CHESS-LISP-ZERO-TENSOR-DESCRIPTOR-ADR (completed, SHA fc11dae)
 
 ---

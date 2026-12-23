@@ -3,7 +3,7 @@
 **Status:** PROPOSED
 **Date:** 2026-08-27
 **Task:** CHESS-LISP-ZERO-TENSOR-DESCRIPTOR-ADR
-**Author:** Vyasa (compiler steward)
+**Project author:** AHAPXICT · **Agent:** Vyasa (compiler steward)
 
 ---
 
