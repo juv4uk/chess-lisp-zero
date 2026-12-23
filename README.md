@@ -162,3 +162,5 @@ authoritative state transition, chronological records і explicit max-ply draw.
 See [NOTICE-third-party.md](NOTICE-third-party.md) before importing any code, weights, dataset or game corpus. Future third-party material must keep its own terms.
 
 Повні правила для агентів і provenance: [політика ВОЛЬНОСТЕЙ](https://github.com/juv4uk/pravda/blob/master/docs/LICENSING-POLICY.md).
+
+Історичні машинні записи авторства та співавторства в Git зафіксовані в [реєстрі корекцій атрибуції](https://github.com/juv4uk/pravda/blob/master/docs/AUTHORSHIP-CORRECTIONS-2026-12-23.md); ці записи не визнаються людським авторством.
