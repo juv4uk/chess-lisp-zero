@@ -34,6 +34,21 @@
 → bounded FPGA kernels
 ```
 
+## Гра проти SENS · Play against SENS
+
+Правила й вибір ходу перенесені на чинний SENS: [lib/sens/chess.lisp](lib/sens/chess.lisp).
+Потрібні `sens` (перевірено на 0.42.3) і Python. Комп'ютер дивиться лише на один
+хід уперед і одну відповідь, тому грає слабко й думає десятки секунд.
+Застосунок Tauri поки лишається на старій мові.
+
+The rules and move choice now run on current SENS. The computer looks one move
+and one reply ahead. The Tauri app still uses the old sources.
+
+```bash
+python tools/sens-play.py          # партія
+python tools/sens-play.py --test   # звірка кількості ходів
+```
+
 ## Поточний стан
 
 `EXECUTED — FIRST SEMANTIC SLICE`:
