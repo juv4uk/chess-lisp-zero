@@ -1,4 +1,4 @@
-import initWasm, * as wasm from "./generated/wasm/my_lisp_wasm.js";
+import initWasm, * as wasm from "./generated/wasm/sens_wasm.js";
 import { ChessApi } from "./chess-api.mjs";
 
 const PIECES = { r: "♜", n: "♞", b: "♝", q: "♛", k: "♚", p: "♟", R: "♖", N: "♘", B: "♗", Q: "♕", K: "♔", P: "♙" };
@@ -86,7 +86,7 @@ async function readSource(name) {
 async function start() {
   try {
     await initWasm();
-    api = new ChessApi(wasm, { chess: await readSource("chess.my"), fen: await readSource("fen.wsm"), api: await readSource("wasm-api.wsm") });
+    api = new ChessApi(wasm, { chess: await readSource("chess.lisp"), fen: await readSource("fen.lisp"), api: await readSource("wasm-api.lisp") });
     state = api.init();
     legalMoves = api.legalMoves();
     render();

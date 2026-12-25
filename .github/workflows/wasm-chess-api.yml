@@ -5,18 +5,18 @@ on:
   push:
     branches: [main]
     paths:
-      - 'lib/chess.my'
-      - 'lib/fen.wsm'
-      - 'lib/wasm-api.wsm'
-      - 'lib/neural-contract.wsm'
-      - 'lib/puct.wsm'
-      - 'lib/self-play.wsm'
-      - 'tests/neural-contract.wsm'
-      - 'tests/neural-fixtures.wsm'
-      - 'tests/puct.wsm'
-      - 'tests/self-play.wsm'
-      - 'tests/replay-verify.wsm'
-      - 'tests/fixtures/self-play-replay-fix.my'
+      - 'lib/chess.lisp'
+      - 'lib/fen.lisp'
+      - 'lib/wasm-api.lisp'
+      - 'lib/neural-contract.lisp'
+      - 'lib/puct.lisp'
+      - 'lib/self-play.lisp'
+      - 'tests/neural-contract.lisp'
+      - 'tests/neural-fixtures.lisp'
+      - 'tests/puct.lisp'
+      - 'tests/self-play.lisp'
+      - 'tests/replay-verify.lisp'
+      - 'tests/fixtures/self-play-replay-fix.lisp'
       - 'training/**'
       - 'tests/test_from_zero_torch.py'
       - 'tests/test_replay.py'
@@ -53,22 +53,22 @@ jobs:
         run: cargo build --locked --release --manifest-path my-lisp/Cargo.toml -p sens-cli --bin sens
 
       - name: Run native chess API fixture
-        run: my-lisp/target/release/sens tests/wasm-api.wsm
+        run: my-lisp/target/release/sens tests/wasm-api.lisp
 
       - name: Run neural input and policy contract
-        run: my-lisp/target/release/sens tests/neural-contract.wsm
+        run: my-lisp/target/release/sens tests/neural-contract.lisp
 
       - name: Run asymmetric neural semantic fixtures
-        run: my-lisp/target/release/sens tests/neural-fixtures.wsm
+        run: my-lisp/target/release/sens tests/neural-fixtures.lisp
 
       - name: Run deterministic PUCT reference
-        run: my-lisp/target/release/sens tests/puct.wsm
+        run: my-lisp/target/release/sens tests/puct.lisp
 
       - name: Run from-zero self-play record contract
-        run: my-lisp/target/release/sens tests/self-play.wsm
+        run: my-lisp/target/release/sens tests/self-play.lisp
 
       - name: Verify frozen WSM self-play replay fixture
-        run: my-lisp/target/release/sens tests/replay-verify.wsm
+        run: my-lisp/target/release/sens tests/replay-verify.lisp
 
       - name: Run bounded from-zero PyTorch checkpoint smoke
         run: |
@@ -79,7 +79,7 @@ jobs:
           PYTHONPATH=. python3 tests/test_arena.py
 
       - name: Build canonical WASM adapter
-        run: wasm-pack build my-lisp/crates/my-lisp-wasm --target nodejs --out-dir "$GITHUB_WORKSPACE/wasm-pkg"
+        run: wasm-pack build my-lisp/crates/sens-wasm --target nodejs --out-dir "$GITHUB_WORKSPACE/wasm-pkg"
 
       - name: Run the same chess sources through real WASM
         run: node tools/wasm-chess-smoke.mjs wasm-pkg
@@ -93,6 +93,6 @@ jobs:
         run: |
           node --check src/chess-api.mjs
           node --check src/app.mjs
-          test -f src/generated/wasm/my_lisp_wasm.js
-          test -f src/generated/wasm/my_lisp_wasm_bg.wasm
-          test -f src/generated/lisp/chess.my
+          test -f src/generated/wasm/sens_wasm.js
+          test -f src/generated/wasm/sens_wasm_bg.wasm
+          test -f src/generated/lisp/chess.lisp

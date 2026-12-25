@@ -7,11 +7,11 @@ import { ChessApi } from "../src/chess-api.mjs";
 const packageDirectory = process.argv[2];
 if (!packageDirectory) throw new Error("usage: node tools/wasm-chess-smoke.mjs <wasm-package>");
 
-const wasm = await import(pathToFileURL(path.resolve(packageDirectory, "my_lisp_wasm.js")));
+const wasm = await import(pathToFileURL(path.resolve(packageDirectory, "sens_wasm.js")));
 const api = new ChessApi(wasm, {
-  chess: fs.readFileSync("lib/chess.my", "utf8"),
-  fen: fs.readFileSync("lib/fen.wsm", "utf8"),
-  api: fs.readFileSync("lib/wasm-api.wsm", "utf8"),
+  chess: fs.readFileSync("lib/chess.lisp", "utf8"),
+  fen: fs.readFileSync("lib/fen.lisp", "utf8"),
+  api: fs.readFileSync("lib/wasm-api.lisp", "utf8"),
 });
 
 const initial = api.init();
