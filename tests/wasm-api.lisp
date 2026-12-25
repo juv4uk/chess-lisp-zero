@@ -1,6 +1,6 @@
-load "lib/chess.lisp")
-load "lib/fen.lisp")
-load "lib/wasm-api.lisp")
+(load "lib/chess.lisp")
+(load "lib/fen.lisp")
+(load "lib/wasm-api.lisp")
 
 (def api-assert
   (lambda (name actual expected)

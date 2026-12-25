@@ -1,5 +1,5 @@
-load "lib/chess.lisp")
-load "lib/fen.lisp")
+(load "lib/chess.lisp")
+(load "lib/fen.lisp")
 
 ; ============================================================================
 ; CHESS-LISP-ZERO-CHESSJS-DIFFERENTIAL — normalized differential gate.

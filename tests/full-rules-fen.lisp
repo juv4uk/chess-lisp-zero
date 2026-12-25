@@ -2,8 +2,8 @@
 ; Deterministic FEN parse/print, castling, en-passant, promotion.
 ; Run: my-lisp tests/full-rules-fen.wsm
 
-load "lib/chess.lisp")
-load "lib/fen.lisp")
+(load "lib/chess.lisp")
+(load "lib/fen.lisp")
 
 (def assert-eq
   (lambda (label actual expected)

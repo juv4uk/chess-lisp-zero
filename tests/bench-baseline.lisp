@@ -1,7 +1,7 @@
-load "lib/chess.lisp")
-load "lib/fen.lisp")
-load "lib/evaluation.lisp")
-load "lib/search.lisp")
+(load "lib/chess.lisp")
+(load "lib/fen.lisp")
+(load "lib/evaluation.lisp")
+(load "lib/search.lisp")
 
 ; ============================================================================
 ; CPU-BASELINE-PROFILE — vector-based my-lisp baseline measurement.

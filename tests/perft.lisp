@@ -1,4 +1,4 @@
-load "lib/chess.lisp")
+(load "lib/chess.lisp")
 
 (def assert-eq
   (lambda (label actual expected)

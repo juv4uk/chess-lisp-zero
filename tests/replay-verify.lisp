@@ -7,13 +7,13 @@
 ; No PyTorch, no training/ edits, no GPU: WSM stays the single semantic
 ; authority. Consumers (torch/cml) may assert against the fixture values.
 
-load "lib/chess.lisp")
-load "lib/fen.lisp")
-load "lib/neural-contract.lisp")
-load "lib/evaluation.lisp")
-load "lib/puct.lisp")
-load "lib/self-play.lisp")
-load "tests/fixtures/self-play-replay-fix.lisp")
+(load "lib/chess.lisp")
+(load "lib/fen.lisp")
+(load "lib/neural-contract.lisp")
+(load "lib/evaluation.lisp")
+(load "lib/puct.lisp")
+(load "lib/self-play.lisp")
+(load "tests/fixtures/self-play-replay-fix.lisp")
 
 ; --- helpers ----------------------------------------------------------
 

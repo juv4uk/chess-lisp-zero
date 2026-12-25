@@ -1,9 +1,9 @@
-load "lib/chess.lisp")
-load "lib/fen.lisp")
-load "lib/neural-contract.lisp")
-load "lib/evaluation.lisp")
-load "lib/puct.lisp")
-load "lib/self-play.lisp")
+(load "lib/chess.lisp")
+(load "lib/fen.lisp")
+(load "lib/neural-contract.lisp")
+(load "lib/evaluation.lisp")
+(load "lib/puct.lisp")
+(load "lib/self-play.lisp")
 
 (def self-play-assert
   (lambda (name condition)

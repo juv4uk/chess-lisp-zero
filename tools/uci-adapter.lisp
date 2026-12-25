@@ -10,6 +10,6 @@
 ;   printf 'uci\nisready\nposition startpos\ngo depth 1\nquit\n' \
 ;     | my-lisp tools/uci-adapter.wsm
 
-load "tools/uci-lib.lisp")
+(load "tools/uci-lib.lisp")
 
 (uci-loop)

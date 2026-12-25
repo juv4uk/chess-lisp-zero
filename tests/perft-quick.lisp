@@ -1,4 +1,4 @@
-load "lib/chess.lisp")
+(load "lib/chess.lisp")
 (def initial (chess-initial-position))
 (print (list (quote legal) (length (chess-legal-moves initial))))
 (print (list (quote depth-1) (chess-perft initial 1)))

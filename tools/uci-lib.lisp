@@ -9,10 +9,10 @@
 ; Dialect mirrors the chess-tauri-zero UCI engine (uci_torch.py) so an
 ; identical dialogue can be replayed against both engines.
 
-load "lib/chess.lisp")
-load "lib/fen.lisp")
-load "lib/evaluation.lisp")
-load "lib/search.lisp")
+(load "lib/chess.lisp")
+(load "lib/fen.lisp")
+(load "lib/evaluation.lisp")
+(load "lib/search.lisp")
 
 (def uci-position-cell (make-vector 1))
 (def uci-startpos-fen

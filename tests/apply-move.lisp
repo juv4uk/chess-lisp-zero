@@ -1,4 +1,4 @@
-load "lib/chess.lisp")
+(load "lib/chess.lisp")
 
 (def apply-assert
   (lambda (name actual expected)

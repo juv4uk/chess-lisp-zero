@@ -1,5 +1,5 @@
-load "lib/chess.lisp")
-load "lib/evaluation.lisp")
+(load "lib/chess.lisp")
+(load "lib/evaluation.lisp")
 
 (def evaluation-assert
   (lambda (name actual expected)
