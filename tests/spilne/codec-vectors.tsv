@@ -1,4 +1,4 @@
-# Джерело: juv4uk/ecosystem/scripts/spilne/codec-vectors.tsv; коміт bb5880d44f8fa56f2fed148da9891d65cfd2971f
+# Повторно використано з juv4uk/ecosystem/scripts/spilne/codec-vectors.tsv; коміт bb5880d44f8fa56f2fed148da9891d65cfd2971f
 # Спільні проби Base64 і шістнадцяткового: один вхід, три відповіді. Годиться всім мовам.
 #
 # Стовпці через табуляцію: назва<TAB>вхід у hex<TAB>base64<TAB>base64url<TAB>hex-великі.

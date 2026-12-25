@@ -1,4 +1,4 @@
-# Джерело: juv4uk/ecosystem/scripts/spilne/codec-bad.tsv; коміт bb5880d44f8fa56f2fed148da9891d65cfd2971f
+# Повторно використано з juv4uk/ecosystem/scripts/spilne/codec-bad.tsv; коміт bb5880d44f8fa56f2fed148da9891d65cfd2971f
 # Хибні входи для Base64 і шістнадцяткового: строгий декодер мусить відхилити кожен.
 #
 # Стовпці через табуляцію: назва<TAB>вид<TAB>значення<TAB>чому.

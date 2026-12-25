@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: LicenseRef-VOLNOSTI
-# Джерело: juv4uk/ecosystem/scripts/spilne/hash-vectors.py; коміт e50eb05c2b8ff72f389bde311575bbf317779fa7
+# Повторно використано з juv4uk/ecosystem/scripts/spilne/hash-vectors.py; коміт e50eb05c2b8ff72f389bde311575bbf317779fa7
 """Спільні проби CRC32 і SHA-256: перевірка файла проб мовою Python.
 
     python3 hash-vectors.py [шлях до hash-vectors.tsv]

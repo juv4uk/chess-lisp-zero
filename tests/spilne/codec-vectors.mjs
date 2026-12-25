@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: LicenseRef-VOLNOSTI
-// Джерело: juv4uk/ecosystem/scripts/spilne/codec-vectors.mjs; коміт bb5880d44f8fa56f2fed148da9891d65cfd2971f
+// Повторно використано з juv4uk/ecosystem/scripts/spilne/codec-vectors.mjs; коміт bb5880d44f8fa56f2fed148da9891d65cfd2971f
 // Спільні проби Base64 і шістнадцяткового: та сама перевірка друга мова - JavaScript (Node.js).
 //
 //     node codec-vectors.mjs [тека з пробами]

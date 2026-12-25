@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: LicenseRef-VOLNOSTI
-# Джерело: juv4uk/ecosystem/scripts/spilne/codec-vectors.py; коміт bb5880d44f8fa56f2fed148da9891d65cfd2971f
+# Повторно використано з juv4uk/ecosystem/scripts/spilne/codec-vectors.py; коміт bb5880d44f8fa56f2fed148da9891d65cfd2971f
 """Спільні проби Base64 і шістнадцяткового: перевірка файлів проб мовою Python.
 
     python3 codec-vectors.py [тека з пробами]

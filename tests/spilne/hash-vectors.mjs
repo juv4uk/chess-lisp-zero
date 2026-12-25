@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: LicenseRef-VOLNOSTI
-// Джерело: juv4uk/ecosystem/scripts/spilne/hash-vectors.mjs; коміт e50eb05c2b8ff72f389bde311575bbf317779fa7
+// Повторно використано з juv4uk/ecosystem/scripts/spilne/hash-vectors.mjs; коміт e50eb05c2b8ff72f389bde311575bbf317779fa7
 // Спільні проби CRC32 і SHA-256: та сама перевірка друга мова - JavaScript (Node.js).
 //
 //     node hash-vectors.mjs [шлях до hash-vectors.tsv]
