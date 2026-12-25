@@ -38,8 +38,11 @@ jobs:
           repository: juv4uk/sens
           path: my-lisp
 
+      - name: Install pinned Zig required by SENS
+        uses: ./my-lisp/.github/actions/install-zig
+
       - name: Install Rust with WASM target
-        uses: dtolnay/rust-toolchain@stable
+        uses: dtolnay/rust-toolchain@1.99.0
         with:
           targets: wasm32-unknown-unknown
 
@@ -47,25 +50,25 @@ jobs:
         uses: jetli/wasm-pack-action@v0.4.0
 
       - name: Build canonical native interpreter
-        run: cargo build --release --manifest-path my-lisp/Cargo.toml -p my-lisp-cli
+        run: cargo build --locked --release --manifest-path my-lisp/Cargo.toml -p sens-cli --bin sens
 
       - name: Run native chess API fixture
-        run: my-lisp/target/release/my-lisp tests/wasm-api.wsm
+        run: my-lisp/target/release/sens tests/wasm-api.wsm
 
       - name: Run neural input and policy contract
-        run: my-lisp/target/release/my-lisp tests/neural-contract.wsm
+        run: my-lisp/target/release/sens tests/neural-contract.wsm
 
       - name: Run asymmetric neural semantic fixtures
-        run: my-lisp/target/release/my-lisp tests/neural-fixtures.wsm
+        run: my-lisp/target/release/sens tests/neural-fixtures.wsm
 
       - name: Run deterministic PUCT reference
-        run: my-lisp/target/release/my-lisp tests/puct.wsm
+        run: my-lisp/target/release/sens tests/puct.wsm
 
       - name: Run from-zero self-play record contract
-        run: my-lisp/target/release/my-lisp tests/self-play.wsm
+        run: my-lisp/target/release/sens tests/self-play.wsm
 
       - name: Verify frozen WSM self-play replay fixture
-        run: my-lisp/target/release/my-lisp tests/replay-verify.wsm
+        run: my-lisp/target/release/sens tests/replay-verify.wsm
 
       - name: Run bounded from-zero PyTorch checkpoint smoke
         run: |
