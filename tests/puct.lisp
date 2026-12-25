@@ -1,6 +1,6 @@
-(load "lib/chess.my")
-(load "lib/evaluation.wsm")
-(load "lib/puct.wsm")
+load "lib/chess.lisp")
+load "lib/evaluation.lisp")
+load "lib/puct.lisp")
 
 (def puct-assert
   (lambda (name condition)

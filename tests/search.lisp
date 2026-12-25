@@ -1,6 +1,6 @@
-(load "lib/chess.my")
-(load "lib/evaluation.wsm")
-(load "lib/search.wsm")
+load "lib/chess.lisp")
+load "lib/evaluation.lisp")
+load "lib/search.lisp")
 
 (def search-assert
   (lambda (name actual expected)

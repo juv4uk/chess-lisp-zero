@@ -1,5 +1,5 @@
-(load "lib/chess.my")
-(load "lib/fen.wsm")
+load "lib/chess.lisp")
+load "lib/fen.lisp")
 
 ; Published reference positions from Chess Programming Wiki, Perft Results.
 ; Depths 1 and 2 form a bounded semantic gate for special-rule generation and

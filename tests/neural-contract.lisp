@@ -1,6 +1,6 @@
-(load "lib/chess.my")
-(load "lib/fen.wsm")
-(load "lib/neural-contract.wsm")
+load "lib/chess.lisp")
+load "lib/fen.lisp")
+load "lib/neural-contract.lisp")
 
 (def neural-assert
   (lambda (name condition)

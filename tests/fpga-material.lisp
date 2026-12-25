@@ -2,8 +2,8 @@
 ; Extracted from lib/evaluation.wsm with zero dependencies.
 ; Run: my-lisp tests/fpga-material.my
 
-(load "/home/agents/GitHub/my-lisp/lib/core.my")
-(load "/home/agents/GitHub/chess-lisp-zero/lib/chess.my")
+load "/home/agents/GitHub/my-lisp/lib/core.lisp")
+load "/home/agents/GitHub/chess-lisp-zero/lib/chess.lisp")
 
 ; Piece material values (centipawns). King = 0 per evaluation.wsm convention.
 (def piece-material

@@ -1,6 +1,6 @@
-(load "lib/chess.my")
-(load "lib/fen.wsm")
-(load "lib/neural-contract.wsm")
+load "lib/chess.lisp")
+load "lib/fen.lisp")
+load "lib/neural-contract.lisp")
 
 ; Compact semantic fixtures for the chess -> neural boundary.  These positions
 ; are repository-authored and deliberately asymmetric so that own/opponent,

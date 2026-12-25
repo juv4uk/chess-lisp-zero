@@ -1,8 +1,8 @@
 ; tensor-test.my - validates tensor descriptor library
 ; Expected: all assertions print t
 
-(load "lib/chess.my")
-(load "lib/tensor.my")
+load "lib/chess.lisp")
+load "lib/tensor.lisp")
 
 ; helper: construct a tensor descriptor
 ; structure: (tensor (shape ...) (layout ...) (channels ...) (data ...))
