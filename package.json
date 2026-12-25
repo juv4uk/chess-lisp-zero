@@ -5,7 +5,7 @@
   "description": "Chess engine on my-lisp with Tauri shell",
   "license": "SEE LICENSE IN LICENSE",
   "scripts": {
-    "test": "python3 tests/spilne/hash-vectors.py && node tests/spilne/hash-vectors.mjs && python3 tests/spilne/codec-vectors.py && node tests/spilne/codec-vectors.mjs",
+    "test": "python3 tests/test_spilne_vectors.py && python3 tests/spilne/hash-vectors.py && node tests/spilne/hash-vectors.mjs && python3 tests/spilne/codec-vectors.py && node tests/spilne/codec-vectors.mjs",
     "build:wasm": "bash scripts/build-wasm.sh",
     "tauri": "tauri"
   },

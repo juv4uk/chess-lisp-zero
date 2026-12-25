@@ -2,13 +2,12 @@
 
 from __future__ import annotations
 
-import base64
-import hashlib
 import json
 from pathlib import Path
 
 import torch
 
+from training.checksums import decode_b64, encode_b64, sha256_hex
 from training.from_zero_torch import INPUT_SIZE, POLICY_SIZE
 
 REPLAY_SCHEMA = "chess-lisp-zero-replay-v1"
@@ -36,11 +35,11 @@ def validate_record(record: dict) -> None:
 
 
 def _encode_rng_state(generator: torch.Generator) -> str:
-    return base64.b64encode(bytes(generator.get_state().tolist())).decode("ascii")
+    return encode_b64(bytes(generator.get_state().tolist()))
 
 
 def _decode_rng_state(encoded: str) -> torch.Tensor:
-    raw = base64.b64decode(encoded, validate=True)
+    raw = decode_b64(encoded)
     return torch.tensor(list(raw), dtype=torch.uint8)
 
 
@@ -90,7 +89,7 @@ class ReplayBuffer:
             "records": self.records,
         }
         replay_path.write_text(json.dumps(payload, separators=(",", ":")) + "\n")
-        digest = hashlib.sha256(replay_path.read_bytes()).hexdigest()
+        digest = sha256_hex(replay_path.read_bytes())
         manifest_path = directory / "replay-manifest.json"
         manifest_path.write_text(
             json.dumps(
@@ -108,7 +107,7 @@ class ReplayBuffer:
         if manifest.get("schema") != REPLAY_SCHEMA:
             raise ValueError("unsupported replay manifest schema")
         replay_path = directory / manifest["file"]
-        actual = hashlib.sha256(replay_path.read_bytes()).hexdigest()
+        actual = sha256_hex(replay_path.read_bytes())
         if actual != manifest.get("sha256"):
             raise ValueError("replay checksum mismatch")
         payload = json.loads(replay_path.read_text())
