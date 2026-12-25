@@ -1,0 +1,39 @@
+name: Спільні проби
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'training/replay.py'
+      - 'tests/test_replay.py'
+      - 'tests/spilne/**'
+      - '.github/workflows/spilni-proby.yml'
+  pull_request:
+    branches: [main]
+    paths:
+      - 'training/replay.py'
+      - 'tests/test_replay.py'
+      - 'tests/spilne/**'
+      - '.github/workflows/spilni-proby.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  shared-vectors:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Python — проби SHA-256 і CRC32
+        run: python3 tests/spilne/hash-vectors.py
+
+      - name: Node.js — проби SHA-256 і CRC32
+        run: node tests/spilne/hash-vectors.mjs
+
+      - name: Python — проби Base64 і hex, з хибними входами
+        run: python3 tests/spilne/codec-vectors.py
+
+      - name: Node.js — проби Base64 і hex, з хибними входами
+        run: node tests/spilne/codec-vectors.mjs
