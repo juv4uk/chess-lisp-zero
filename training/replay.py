@@ -88,7 +88,7 @@ class ReplayBuffer:
             "rng_state": _encode_rng_state(self.generator),
             "records": self.records,
         }
-        replay_path.write_text(json.dumps(payload, separators=(",", ":")) + "\n")
+        replay_path.write_text(json.dumps(payload, separators=(",", ":")) + "\n", encoding="utf-8")
         digest = sha256_hex(replay_path.read_bytes())
         manifest_path = directory / "replay-manifest.json"
         manifest_path.write_text(
@@ -97,20 +97,21 @@ class ReplayBuffer:
                 indent=2,
                 sort_keys=True,
             )
-            + "\n"
+            + "\n",
+            encoding="utf-8",
         )
         return manifest_path
 
     @classmethod
     def load(cls, directory: Path) -> "ReplayBuffer":
-        manifest = json.loads((directory / "replay-manifest.json").read_text())
+        manifest = json.loads((directory / "replay-manifest.json").read_text(encoding="utf-8"))
         if manifest.get("schema") != REPLAY_SCHEMA:
             raise ValueError("unsupported replay manifest schema")
         replay_path = directory / manifest["file"]
         actual = sha256_hex(replay_path.read_bytes())
         if actual != manifest.get("sha256"):
             raise ValueError("replay checksum mismatch")
-        payload = json.loads(replay_path.read_text())
+        payload = json.loads(replay_path.read_text(encoding="utf-8"))
         if payload.get("schema") != REPLAY_SCHEMA:
             raise ValueError("unsupported replay payload schema")
         replay = cls(payload["capacity"], payload["seed"])
