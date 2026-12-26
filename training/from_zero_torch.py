@@ -197,14 +197,14 @@ def save_checkpoint(
         "state": {"file": state_path.name, "sha256": _sha256(state_path)},
     }
     manifest_path = directory / "manifest.json"
-    manifest_path.write_text(json.dumps(manifest, indent=2, sort_keys=True) + "\n")
+    manifest_path.write_text(json.dumps(manifest, indent=2, sort_keys=True) + "\n", encoding="utf-8")
     return manifest_path
 
 
 def load_checkpoint(
     directory: Path, device: torch.device
 ) -> tuple[PolicyValueNetwork, torch.optim.Optimizer, dict]:
-    manifest = json.loads((directory / "manifest.json").read_text())
+    manifest = json.loads((directory / "manifest.json").read_text(encoding="utf-8"))
     if manifest.get("schema") != CHECKPOINT_SCHEMA:
         raise ValueError("unsupported checkpoint schema")
     if manifest.get("mode") != "from-zero" or manifest.get("teacher_data") is not False:
