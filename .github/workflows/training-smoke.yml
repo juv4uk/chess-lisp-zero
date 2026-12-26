@@ -1,0 +1,51 @@
+name: From-zero training smoke
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "training/**"
+      - "tests/test_from_zero_torch.py"
+      - "tests/test_replay.py"
+      - "tests/test_exploration.py"
+      - "tests/test_arena.py"
+      - ".github/workflows/training-smoke.yml"
+  pull_request:
+    branches: [main]
+    paths:
+      - "training/**"
+      - "tests/test_from_zero_torch.py"
+      - "tests/test_replay.py"
+      - "tests/test_exploration.py"
+      - "tests/test_arena.py"
+      - ".github/workflows/training-smoke.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  cpu-smoke:
+    name: CPU checkpoint and replay tests
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install pinned CPU PyTorch
+        run: python -m pip install --disable-pip-version-check torch==2.8.0 --index-url https://download.pytorch.org/whl/cpu
+
+      - name: Run from-zero checkpoint, replay, exploration and arena smoke tests
+        env:
+          PYTHONPATH: .
+        run: |
+          python tests/test_from_zero_torch.py
+          python tests/test_replay.py
+          python tests/test_exploration.py
+          python tests/test_arena.py
