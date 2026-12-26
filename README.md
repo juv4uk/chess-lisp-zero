@@ -22,12 +22,13 @@
 **Автор · Author:** [AHAPXICT](https://github.com/juv4uk)
 
 Локальний дослідницький репозиторій для шахового рушія та навчальних
-експериментів, виражених через `my-lisp`.
+експериментів, виражених через [SENS](https://github.com/juv4uk/sens) — мову,
+яка раніше мала назву `my-lisp`.
 
 Це полігон повної зв’язки:
 
 ```text
-шахова семантика в my-lisp
+шахова семантика в SENS (історична назва `my-lisp`)
 → CPU-еталон
 → Tauri application shell
 → CML/CUDA-виміряні ядра
@@ -64,7 +65,8 @@ python tools/sens-play.py --test   # звірка кількості ходів
 - `tests/apply-move.wsm` — застосування звичайних ходів, рокіровки,
   en-passant і всіх чотирьох перетворень пішака;
 - `lib/wasm-api.wsm` + `src/chess-api.mjs` — typed JSON-safe facade над
-  persistent `my-lisp-wasm` session без дублювання шахових правил у JS;
+  persistent SENS WASM session без дублювання шахових правил у JS (назва
+  `my-lisp-wasm` лишається історичним ім'ям runtime-артефакту);
 - `src/app.mjs` — playable human move slice: authoritative FEN rendering,
   legal-target highlighting, move application and terminal status via WASM;
 - `lib/evaluation.wsm` — детермінована material evaluation;
@@ -94,6 +96,9 @@ perft-позиції додатково перевіряють їх у зв'яз
 
 Запуск із checkout `chess-lisp-zero`:
 
+Наведені нижче шлях checkout і назва виконуваного файла `my-lisp` —
+історичні імена; семантичне джерело мови зараз — [juv4uk/sens](https://github.com/juv4uk/sens).
+
 ```bash
 /home/agents/GitHub/my-lisp/target/release/my-lisp tests/perft-quick.my
 /home/agents/GitHub/my-lisp/target/release/my-lisp tests/apply-move.wsm
@@ -114,7 +119,7 @@ Workflow `Windows release artifact` збирає на вимогу непідп�
 
 ## Межі
 
-- `my-lisp` є авторитетом семантики мови.
+- [SENS](https://github.com/juv4uk/sens) є єдиним авторитетом семантики мови; `my-lisp` — її історична назва.
 - Цей репозиторій володіє шаховою моделлю, шаховими алгоритмами та доказами
   їх виконання на `my-lisp`.
 - Після стабілізації шахове ядро є кандидатом до перенесення в `my-lisp/lib`
